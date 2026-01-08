@@ -1,0 +1,6 @@
+a = float(input("enter your first number "))
+b =float(input("enter your second number "))
+c = float(input("enter your third number "))
+avg = (a + b + c) / (3)
+SUM = (a + b + c)
+print(avg, "\n" ,SUM)
